@@ -1,0 +1,226 @@
+[
+ {
+  "product": "scene",
+  "view": "hero",
+  "look": "light",
+  "w": 2400,
+  "h": 1120,
+  "name": "scene-hero"
+ },
+ {
+  "product": "headphones",
+  "variant": "graphite",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "headphones",
+  "variant": "graphite",
+  "view": "side",
+  "look": "light"
+ },
+ {
+  "product": "headphones",
+  "variant": "silver",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "headphones",
+  "variant": "silver",
+  "view": "side",
+  "look": "light"
+ },
+ {
+  "product": "headphones",
+  "variant": "sand",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "headphones",
+  "variant": "sand",
+  "view": "side",
+  "look": "light"
+ },
+ {
+  "product": "speaker",
+  "variant": "charcoal",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "speaker",
+  "variant": "charcoal",
+  "view": "top",
+  "look": "light"
+ },
+ {
+  "product": "speaker",
+  "variant": "sand",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "speaker",
+  "variant": "sand",
+  "view": "top",
+  "look": "light"
+ },
+ {
+  "product": "keyboard",
+  "variant": "graphite",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "keyboard",
+  "variant": "graphite",
+  "view": "top",
+  "look": "light"
+ },
+ {
+  "product": "keyboard",
+  "variant": "graphite",
+  "view": "detail",
+  "look": "light"
+ },
+ {
+  "product": "keyboard",
+  "variant": "silver",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "keyboard",
+  "variant": "silver",
+  "view": "top",
+  "look": "light"
+ },
+ {
+  "product": "keyboard",
+  "variant": "silver",
+  "view": "detail",
+  "look": "light"
+ },
+ {
+  "product": "mouse",
+  "variant": "graphite",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "mouse",
+  "variant": "graphite",
+  "view": "top",
+  "look": "light"
+ },
+ {
+  "product": "mouse",
+  "variant": "white",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "mouse",
+  "variant": "white",
+  "view": "top",
+  "look": "light"
+ },
+ {
+  "product": "lamp",
+  "variant": "black",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "lamp",
+  "variant": "black",
+  "view": "detail",
+  "look": "light"
+ },
+ {
+  "product": "lamp",
+  "variant": "aluminium",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "lamp",
+  "variant": "aluminium",
+  "view": "detail",
+  "look": "light"
+ },
+ {
+  "product": "stand",
+  "variant": "silver",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "stand",
+  "variant": "silver",
+  "view": "side",
+  "look": "light"
+ },
+ {
+  "product": "stand",
+  "variant": "graphite",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "stand",
+  "variant": "graphite",
+  "view": "side",
+  "look": "light"
+ },
+ {
+  "product": "hub",
+  "variant": "graphite",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "hub",
+  "variant": "graphite",
+  "view": "front",
+  "look": "light"
+ },
+ {
+  "product": "hub",
+  "variant": "silver",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "hub",
+  "variant": "silver",
+  "view": "front",
+  "look": "light"
+ },
+ {
+  "product": "powerbank",
+  "variant": "graphite",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "powerbank",
+  "variant": "graphite",
+  "view": "end",
+  "look": "light"
+ },
+ {
+  "product": "powerbank",
+  "variant": "sand",
+  "view": "hero",
+  "look": "light"
+ },
+ {
+  "product": "powerbank",
+  "variant": "sand",
+  "view": "end",
+  "look": "light"
+ }
+]

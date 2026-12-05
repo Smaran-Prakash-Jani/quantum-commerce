@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["sin1"],
+  "functions": {
+    "src/app/api/jobs/restock/route.ts": {
+      "experimentalTriggers": [{ "type": "schedule/v1beta" }]
+    }
+  },
+  "schedules": {
+    "nightly-restock": {
+      "schedule": "0 3 * * *",
+      "timezone": "UTC",
+      "function": "api/jobs/restock"
+    }
+  }
+}

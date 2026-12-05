@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #e9e8e4;
+  --color-studio: #dddbd7;
+  --color-sheet: #f6f5f2;
+  --color-ink: #222327;
+  --color-ink-2: #55565b;
+  --color-ink-3: #7d7e82;
+  --color-line: #cbc9c4;
+  --color-line-soft: #dad8d3;
+  --color-signal: #ff5b1f;
+  --color-ok: #2f7d4f;
+  --color-warn: #a4520f;
+  --color-bad: #b42318;
+
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1.1rem;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.35rem;
+  --text-body: 1rem;
+  --text-body--line-height: 1.6rem;
+  --text-lead: 1.3125rem;
+  --text-lead--line-height: 1.9rem;
+  --text-title: 2.25rem;
+  --text-title--line-height: 2.5rem;
+  --text-display: clamp(2.75rem, 6vw, 4.5rem);
+  --text-display--line-height: 1;
+
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    font-feature-settings: "tnum" 0;
+  }
+  ::selection { background: var(--color-ink); color: var(--color-paper); }
+  :focus-visible { outline: 2px solid var(--color-ink); outline-offset: 3px; border-radius: 2px; }
+  input, select, textarea, button { font: inherit; }
+}
+
+@utility font-wide { font-stretch: 125%; }
+@utility font-semiwide { font-stretch: 112%; }
+@utility font-narrow { font-stretch: 85%; }
+@utility tabular { font-variant-numeric: tabular-nums; }
+
+/* model codes: the brand's one loud typographic gesture */
+@utility code-mark {
+  font-stretch: 125%;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 0.82;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* the bag slides in from the right */
+.bag-drawer[open] { animation: bag-in 0.38s var(--ease-out-quart); }
+.bag-drawer[open]::backdrop { animation: fade-in 0.3s ease-out; }
+@keyframes bag-in { from { transform: translateX(100%); } to { transform: none; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* the desk photo melts into the page: top and bottom edges always, side edges once the screen is wider than the photo */
+.desk-fade { mask-image: linear-gradient(to bottom, transparent, #000 4%, #000 86%, transparent); }
+@media (min-width: 1921px) {
+  .desk-fade {
+    mask-image: linear-gradient(to bottom, transparent, #000 4%, #000 86%, transparent), linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+    mask-composite: intersect;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "quantum-render",
+  "private": true,
+  "type": "module",
+  "description": "Offline product renders for the Quantum store: three.js scenes path-traced in headless Chromium",
+  "devDependencies": {
+    "three": "0.187.0",
+    "three-gpu-pathtracer": "0.0.30",
+    "three-mesh-bvh": "0.10.0",
+    "vite": "8.4.1"
+  }
+}
