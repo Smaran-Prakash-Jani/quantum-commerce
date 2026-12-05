@@ -17,15 +17,19 @@ function place(mod, variant, [x, z], deg = 0) {
   return holder;
 }
 
-export function build() {
+export function build({ view } = {}) {
+  // the portrait card shot keeps to the right-hand group; speaker and headphones would only peek in at the edge
+  const compact = view === 'card';
   const group = new THREE.Group();
   group.add(place(keyboard, 'graphite', [0, 6]));
   const m = mouse.build({ variant: 'graphite' }).object;
   m.rotation.y = THREE.MathUtils.degToRad(-6);
   m.position.set(25, 0, 8);
   group.add(m);
-  group.add(place(speaker, 'charcoal', [-27, -9]));
-  group.add(place(headphones, 'sand', [-47, 5], 32));
+  if (!compact) {
+    group.add(place(speaker, 'charcoal', [-27, -9]));
+    group.add(place(headphones, 'sand', [-47, 5], 32));
+  }
   const pb = powerbank.build({ variant: 'sand' }).object;
   pb.rotation.y = THREE.MathUtils.degToRad(-16);
   pb.position.set(39, 0, -7);
@@ -40,6 +44,8 @@ export function build() {
     views: {
       hero: { position: [-10, 41, 100], target: [-10, 11, -6], fov: 30, fStop: 8 },
       wide: { position: [-6, 50, 112], target: [-5, 6, -8], fov: 30, fStop: 8 },
+      // portrait 4:5 for the portfolio card: keyboard, hub, lamp, mouse and power bank
+      card: { position: [-15.6, 86.2, 123.2], target: [13.5, 14, -10], fov: 30, fStop: 8 },
     },
   };
 }

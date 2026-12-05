@@ -12,6 +12,7 @@ await mkdir('public/hero', { recursive: true });
 const files = (await readdir(SRC)).filter((f) => f.endsWith('.png'));
 for (const f of files) {
   const name = f.replace(/\.png$/, '');
+  if (name === 'scene-card') continue; // portrait shot for the portfolio card, not a store image
   const img = sharp(path.join(SRC, f)).linear(LIFT, 0);
   if (name === 'scene-hero') {
     await img.clone().webp({ quality: 86, effort: 6 }).toFile('public/hero/desk.webp');

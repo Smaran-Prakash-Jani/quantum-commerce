@@ -21,7 +21,7 @@ window.__status = { stage: 'init' };
 
 async function main() {
   const mod = await products[`./products/${name}.js`]();
-  const product = mod.build({ variant });
+  const product = mod.build({ variant, view: viewName });
   const view = product.views[viewName] ?? product.views.hero;
   if (view.spin) product.object.rotation.y += THREE.MathUtils.degToRad(view.spin);
 
